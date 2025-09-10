@@ -1,5 +1,5 @@
 # Guacamole
 ## Ingedrients 
 - Avocado
-- Lemon 
+- Lime 
 ## Instructions
